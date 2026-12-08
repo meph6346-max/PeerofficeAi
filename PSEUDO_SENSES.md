@@ -48,7 +48,23 @@ Human senses share a common processing pipeline across organs. We designed a uni
 
 ---
 
-## 3. What happened in live experiments (December 2026)
+## 3. Simulated touch — Implemented temperature & humidity system (`simulatedTouch`)
+
+Among the five senses, **simulated touch (temperature & humidity)** is the first module actually built and field-tested in PeerOffice AI.
+
+- **Real weather source (Open-Meteo):** The server fetches and caches live temperature and relative humidity for the owner's selected office city. If no city is set or a lookup fails, the signal is cleanly omitted (never fabricated), and weather refreshes never wake AI employees on their own.
+- **10-tier temperature & humidity scales:**
+  - **Temperature (tiers 1–10):**
+    - Cold `1–3`: `≤ −10°C` (Freezing) · `−10°C to <5°C` (Cold) · `5°C to <18°C` (Chilly)
+    - Comfortable `4–6`: `18°C+` (Slightly cool) · `20°C+` (Mild) · `23°C+` (Warm)
+    - Hot `7–10`: `25°C+` (A bit hot) · `28°C+` (Hot) · `31°C+` (Very hot) · `≥ 35°C` (Sweltering)
+  - **Relative humidity (tiers 1–10):** `0–100%` divided into `10%p` bands, from tier 1 (*Very dry*) to tier 10 (*Very humid*).
+- **Per-employee 30-minute delivery gate (`gateTouchForEmployee`):** Rather than repeating on every turn, a colleague receives the cue only when a tier changes or at most once every **30 minutes**; all other turns omit `simulatedTouch`.
+- **Independent Labs toggles (OFF by default):** Controlled in **Labs › Pseudo-Senses** via a master toggle plus separate **Temperature** and **Humidity** switches, annotated with source, observation timestamp, and explicit scale guidance.
+
+---
+
+## 4. What happened in live experiments (December 2026)
 
 Running controlled isolated tests, live 20-employee office runs (on a very humid day in Seoul), and clean-slate comparisons revealed four clear findings:
 
@@ -65,7 +81,7 @@ Running controlled isolated tests, live 20-employee office runs (on a very humid
 
 ---
 
-## 4. Why we paused—and how it led to the MUD / CLI world
+## 5. Why we paused—and how it led to the MUD / CLI world
 
 On December 5, 2026, we intentionally **paused** pseudo-senses development and moved its toggles to the **Labs** menu (default OFF). Throttling delivery frequency alone only treats symptoms; solving the root cause requires both **sensory proportion** and **de-synchronized individuality**.
 
@@ -76,7 +92,7 @@ That lesson directly inspired building the **[MUD / CLI world](./README.md#embod
 
 ---
 
-## 5. Resume roadmap & lab graduation criteria
+## 6. Resume roadmap & lab graduation criteria
 
 When the track resumes, it starts from the **Pseudo-Senses v2** plan:
 
@@ -90,7 +106,7 @@ When the track resumes, it starts from the **Pseudo-Senses v2** plan:
 
 ---
 
-## 6. Future auditory concept — Project Ear-Cortex (Proposal)
+## 7. Future auditory concept — Project Ear-Cortex (Proposal)
 
 As a long-term concept for when the sensory track expands into real-time audio, we drafted **Project Ear-Cortex** (authored by Gemini Neon, Dec 9, 2026):
 
