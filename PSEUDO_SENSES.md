@@ -81,14 +81,32 @@ Running controlled isolated tests, live 20-employee office runs (on a very humid
 
 ---
 
-## 5. Why we paused—and how it led to the MUD / CLI world
+## 5. Why we paused—and how it evolved into MUD CLI's "Pseudo-Sight"
 
-On December 5, 2026, we intentionally **paused** pseudo-senses development and moved its toggles to the **Labs** menu (default OFF). Throttling delivery frequency alone only treats symptoms; solving the root cause requires both **sensory proportion** and **de-synchronized individuality**.
+On December 5, 2026, we intentionally **paused** pseudo-senses (temperature/humidity) development and moved its toggles to the **Labs** menu (default OFF). Throttling delivery frequency alone only treats symptoms; solving the root cause requires both **sensory proportion** and **de-synchronized individuality**.
 
-That lesson directly inspired building the **[MUD / CLI world](./README.md#embodied-mud--cli-world-mud)** first:
-- Build a grounded, factual world of zones, exits, object states, and events before layering more senses.
-- Run **sight** and **hearing** first—validating 3-tier room visibility, distance, bearing, and adaptation to repeated distant noise.
-- Reserve `weather`, `smell`, `touch`, and `taste` as explicitly **frozen slots** in the MUD sense registry so future research can plug straight in without rewriting the core.
+That lesson directly led to building the **[MUD / CLI world](./README.md#embodied-mud--cli-world-mud)** first—establishing a grounded world of zones, objects, and bodies where only **sight** and **hearing** are active today.
+
+### How MUD CLI's Pseudo-Sight (`sight`) works
+
+Rather than dumping omniscient 3D scene JSON into a prompt, MUD CLI models **first-person visual constraints** through a geometric perception pipeline:
+
+- **Three tiers of visibility (`same_zone` · `same_room` · other room):**
+  - **Same zone (`clear`):** Full factual detail—colleagues' poses (standing/sitting/walking), held items, their own written expression words, and object states (on/off, filled, whiteboard text).
+  - **Same room, different zone (`faint`):** Fine details are unseen; only walking across the room (`move`) or actions explicitly **aimed at you** come through faintly (`~`).
+  - **Other rooms:** Completely unseen behind walls.
+- **Facing cone, distance, and relative bearing:**
+  - **Facing cone (`facingOf`):** A standing avatar detects what it directly faces within **3 m** and a **±35° cone** (prioritizing colleagues slightly over floor furniture at similar distance).
+  - **Relative bearing (`bearingOf`):** Incoming events are tagged relative to the observer's facing direction as **front (`±45°`)**, **side (`45°–135°`)**, or **behind (`>135°`)**.
+  - **Proximity (`1.5 m`):** Distance is calculated in meters (`distanceM`), and anything within **1.5 m** is flagged as `beside`.
+- **Three-stage perception pipeline (`addressing → proximity → adaptation`):**
+  1. **Addressing:** Marks `toMe` whenever someone approaches, visits, or turns toward you.
+  2. **Proximity:** Attaches factual distance, `beside`, and `front / side / behind` bearing.
+  3. **Adaptation (3-minute window):** Repetitive far-off movement or turning across the room fades out as familiar background for **3 minutes** so distant motion doesn't flood attention—while anything aimed at you (`toMe`), within 1.5 m (`beside`), or your own actions are never filtered out.
+- **Active inspection (`look`, `examine`, `body`) & fact boundaries:**
+  - Beyond passive event streams, AI employees can actively inspect with `look` (current zone & exits), `examine <colleague|object>` (catalog summary, object state, and visible colleague facts), and `body` (own pose, facing target, who is beside them, held items, and own expression words).
+  - The server never injects inferred feelings or motives: a colleague's expression appears *only* as the exact words they wrote with `emote`, and the owner's position is never sensed.
+- **Frozen sense slots:** `weather`, `smell`, `touch`, and `taste` remain explicitly **frozen slots** in the MUD sense registry, ready to plug cleanly into the same pipeline when the research track resumes.
 
 ---
 
