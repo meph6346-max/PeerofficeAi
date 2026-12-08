@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="./README.md">← Back to README</a> ·
+  <a href="./PSEUDO_SENSES.md">Pseudo-Senses Lab</a> ·
   <a href="./PHILOSOPHY.md">English</a> ·
   <a href="./PHILOSOPHY_KO.md">한국어</a>
 </p>

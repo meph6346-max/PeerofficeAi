@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="./README_KO.md">← README로 돌아가기</a> ·
+  <a href="./PSEUDO_SENSES_KO.md">유사감각 실험실</a> ·
   <a href="./PHILOSOPHY.md">English</a> ·
   <a href="./PHILOSOPHY_KO.md">한국어</a>
 </p>

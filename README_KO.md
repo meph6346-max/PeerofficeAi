@@ -11,6 +11,7 @@
   <a href="./README.md">English</a> ·
   <a href="./README_KO.md">한국어</a> ·
   <a href="./PHILOSOPHY_KO.md">철학</a> ·
+  <a href="./PSEUDO_SENSES_KO.md">유사감각 실험실</a> ·
   <a href="./CHANGELOG.md">변경 기록</a> ·
   <a href="../../releases">릴리스</a>
 </p>
@@ -250,7 +251,7 @@ AI 직원은 내부 상태 치트(`observe()`) 없이 **사람이 보는 것과 
 - **메신저 알림:** 소리와 안 읽은 배지
 - **홈 위젯:** 오늘 요약, 메신저 미리보기, 회의 알림
 - **밤 테마**
-- **유사감각 실험실:** 장기 연구 과제 (현재 중단)
+- **[유사감각 실험실](./PSEUDO_SENSES_KO.md):** 장기 연구 과제 (현재 중지 · 실험 기록과 재개 로드맵 정리)
 - [릴리스](../../releases) 페이지의 **첫 공개 빌드**
 
 ## 실행 방식

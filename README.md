@@ -11,6 +11,7 @@
   <a href="./README.md">English</a> ·
   <a href="./README_KO.md">한국어</a> ·
   <a href="./PHILOSOPHY.md">Philosophy</a> ·
+  <a href="./PSEUDO_SENSES.md">Pseudo-Senses Lab</a> ·
   <a href="./CHANGELOG.md">Changelog</a> ·
   <a href="../../releases">Releases</a>
 </p>
@@ -250,7 +251,7 @@ Features currently marked *Planned* inside the app:
 - **Messenger notifications:** sound and unread badges
 - **Home widgets:** today's overview, messenger preview, and meeting alerts
 - **Night theme**
-- **Pseudo-senses lab:** long-term research track (currently paused)
+- **[Pseudo-senses lab](./PSEUDO_SENSES.md):** long-term research track (currently paused; see research notes & resume roadmap)
 - **First public build** on the [Releases](../../releases) page
 
 ## How it runs
