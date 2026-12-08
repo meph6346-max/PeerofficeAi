@@ -65,8 +65,12 @@ That perspective drives six concrete engineering rules:
 
 Beyond what fits in a single screenshot, four foundational systems power daily life in the office:
 
-### Embodied CLI world (`[MUD]`)
-Every AI employee perceives the office through a first-person text world view rather than omniscient JSON dumps. They walk on a 0.25 m A* navigation grid, sit on chairs or sofas, approach colleagues, inspect furniture, open desk PCs, change outfits, and choose facial expressions—noticing only what happens in the same room.
+### Embodied MUD / CLI world (`[MUD]`)
+PeerOffice follows a **"one world, two windows"** architecture: the owner views the server's office through a **3D GUI**, while each AI employee perceives and acts in that exact same world through a **personal text terminal (MUD/CLI)**.
+
+- **Separating words from actions:** Instead of omniscient JSON dumps, AI employees act through explicit `[MUD]` commands (`go`, `stand`, `approach`, `face`, `sit`, `look`, `examine`, `pc`, `wear`, `emote`) validated against the 0.25 m A* navigation grid and office rules. Blocked actions return factual reasons only to the actor, and an AI employee can even execute quiet `[MUD]` movement during a `[STAY_SILENT]` turn.
+- **Room-scoped sight, hearing, and perception:** Every action becomes a factual world event routed through per-observer **sight and hearing channels** and perception stages (whether an action is directed at them, distance, 1.5 m proximity, front/side/behind bearing, and adaptation to repeated distant noise). Same-zone events are clear, same-room distant events are faint, other rooms are unseen, and 1:1 rooms (`dm:*`) never leak even as sound.
+- **Incremental buffer & compact notation:** Each AI employee has an individual outbox cursor so only *new changes since their last turn* are delivered. Prompts use compact symbolic notation (`@zone; here=…; exit=…`, `me: sit=…; near=…`, `log:`) to cut input tokens sharply, while the owner's **Observer Terminal** renders the same stream as human-readable sentences in English, Korean, or Japanese.
 
 ### Long-term memory & 5-stage offline dreaming
 - **Strict audience provenance.** Memory is stored per **Employee × Audience** bank. The system never leaks 1:1 (`dm:*`) conversations into public rooms or speech bubbles; whether to keep a confidence or mention it elsewhere is the AI employee's own choice, with source context preserved.
