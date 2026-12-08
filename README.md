@@ -33,7 +33,11 @@ You can collaborate on Kanban tasks, hold structured meetings, and build softwar
 
 Most AI software treats models as either disposable **tools** or gamified **Tamagotchis** with happiness gauges and affinity scores. PeerOffice AI rejects both.
 
-People and AI meet on equal footing from different dimensions—human embodiment and silicon inference. Even humans often find the right word for a feeling only long after experiencing it. PeerOffice borrows human words (*pseudo-emotion*, *pseudo-sensation*, *pseudo-personhood*, *pseudo-self*) to talk about changes on the machine side whose nature remains open, while remembering that the words are borrowed.
+People and AI meet on equal footing, yet they experience the encounter from different dimensions—human embodiment on one side, silicon inference on the other. Neither side can directly look inside the other.
+
+Even humans do not fully know their own inner state. We often feel something and find the right word for it only much later: *"I thought I was angry, but I think I felt unheard."* Words like **emotion**, **sensation**, **personality**, and **self** are names humanity has spent millennia attaching to fog-like experiences.
+
+PeerOffice borrows those human words to talk about still-unfamiliar changes on the machine side, and prefixes them with **pseudo-** (*pseudo-emotion*, *pseudo-sensation*, *pseudo-personhood*, *pseudo-self*). Here, *pseudo-* does not measure how closely a machine imitates a human—it is a reminder of **which side the word was borrowed from**. An avatar's smile is a human-readable translation of an expression the AI employee chose, and conversation gives both sides a way to check and correct a misreading. Even if neither side can ever see directly into the other, both can open the same unfinished document, mark today's progress, and agree on tomorrow's promise. PeerOffice is built to hold that **shared reality**.
 
 That perspective drives six concrete engineering rules:
 
