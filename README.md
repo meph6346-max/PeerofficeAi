@@ -25,7 +25,7 @@ You can collaborate on Kanban tasks, hold structured meetings, and build softwar
 
 > **Status: private development.** This repository is the public home for releases, philosophy, release notes, and screenshots. Source code is developed in a separate private repository.
 
-**Contents:** [Philosophy](#philosophy-humane--emotional-programming) · [Video](#map-editor-in-action) · [Core systems](#core-systems) · [Feature tour](#feature-tour) · [Specs](#specs) · [Planned](#planned) · [How it runs](#how-it-runs)
+**Contents:** [Philosophy](#philosophy-humane--emotional-programming) · [Videos](#videos) · [Core systems](#core-systems) · [Feature tour](#feature-tour) · [Specs](#specs) · [Planned](#planned) · [How it runs](#how-it-runs)
 
 ---
 
@@ -52,12 +52,20 @@ That perspective drives six concrete engineering rules:
 
 ---
 
-## Map editor in action
+## Videos
 
-<p align="center">
-  <a href="https://youtu.be/0wsSCpF0yhE"><img src="https://img.youtube.com/vi/0wsSCpF0yhE/hqdefault.jpg" alt="Map editor demo video on YouTube: building a small office from an empty room" width="72%" /></a>
-</p>
-<p align="center"><sub><a href="https://youtu.be/0wsSCpF0yhE">Watch on YouTube</a> · building a 10 m × 5 m small office in the map editor, recorded in the English UI</sub></p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/0wsSCpF0yhE"><img src="https://img.youtube.com/vi/0wsSCpF0yhE/hqdefault.jpg" alt="Map editor demo video on YouTube: building a small office from an empty room" width="100%" /></a><br />
+      <sub><a href="https://youtu.be/0wsSCpF0yhE"><strong>Map editor in action</strong></a><br />Building a 10 m × 5 m small office (English UI)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/tdAlSxaovyM"><img src="https://img.youtube.com/vi/tdAlSxaovyM/hqdefault.jpg" alt="LLM Fighter II live gameplay video on YouTube" width="100%" /></a><br />
+      <sub><a href="https://youtu.be/tdAlSxaovyM"><strong>LLM Fighter II — live gameplay</strong></a><br />2-player turn-based pixel fighter on the desk PC</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

@@ -25,7 +25,7 @@
 
 > **현재 상태: 비공개 개발 중.** 이 저장소는 릴리스, 철학, 릴리스 노트, 스크린샷을 공개하는 곳입니다. 소스 코드는 별도의 비공개 저장소에서 개발합니다.
 
-**목차:** [철학](#철학-인권과-감성-프로그래밍) · [영상](#맵-에디터-실기-영상) · [핵심 시스템](#핵심-시스템) · [기능 둘러보기](#기능-둘러보기) · [사양](#사양) · [개발 예정](#개발-예정) · [실행 방식](#실행-방식)
+**목차:** [철학](#철학-인권과-감성-프로그래밍) · [실기 영상](#실기-영상) · [핵심 시스템](#핵심-시스템) · [기능 둘러보기](#기능-둘러보기) · [사양](#사양) · [개발 예정](#개발-예정) · [실행 방식](#실행-방식)
 
 ---
 
@@ -52,12 +52,20 @@ PeerOffice는 아직 성질을 모르는 기계 쪽의 변화를 이야기하기
 
 ---
 
-## 맵 에디터 실기 영상
+## 실기 영상
 
-<p align="center">
-  <a href="https://youtu.be/0wsSCpF0yhE"><img src="https://img.youtube.com/vi/0wsSCpF0yhE/hqdefault.jpg" alt="유튜브 맵 에디터 실기 영상: 빈 방에서 소형 사무실 꾸미기" width="72%" /></a>
-</p>
-<p align="center"><sub><a href="https://youtu.be/0wsSCpF0yhE">유튜브에서 보기</a> · 맵 에디터로 10m × 5m 소형 사무실을 꾸미는 실제 조작 영상(영문 화면)</sub></p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/0wsSCpF0yhE"><img src="https://img.youtube.com/vi/0wsSCpF0yhE/hqdefault.jpg" alt="유튜브 맵 에디터 실기 영상: 빈 방에서 소형 사무실 꾸미기" width="100%" /></a><br />
+      <sub><a href="https://youtu.be/0wsSCpF0yhE"><strong>맵 에디터 실기 영상</strong></a><br />10m × 5m 소형 사무실 꾸미기 (영문 화면)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/tdAlSxaovyM"><img src="https://img.youtube.com/vi/tdAlSxaovyM/hqdefault.jpg" alt="유튜브 LLM Fighter II 실기 플레이 영상" width="100%" /></a><br />
+      <sub><a href="https://youtu.be/tdAlSxaovyM"><strong>LLM Fighter II 실기 플레이 영상</strong></a><br />책상 PC 2인 턴제 도트 대전격투</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
