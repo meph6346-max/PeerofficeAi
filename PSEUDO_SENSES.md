@@ -108,6 +108,11 @@ Rather than dumping omniscient 3D scene JSON into a prompt, MUD CLI models **fir
   - The server never injects inferred feelings or motives: a colleague's expression appears *only* as the exact words they wrote with `emote`, and the owner's position is never sensed.
 - **Frozen sense slots:** `weather`, `smell`, `touch`, and `taste` remain explicitly **frozen slots** in the MUD sense registry, ready to plug cleanly into the same pipeline when the research track resumes.
 
+#### Future extension — On-demand first-person vision (`[MUD] gaze` / `focus_look`)
+- **Two-tier sight architecture:** Keep the lightweight text/symbolic MUD view running by default to save tokens and GPU, and when an AI employee chooses to invoke a precision look command (e.g. `[MUD] gaze`), capture **one first-person 3D screenshot** from the avatar's eye height (~1.3 m) and current facing direction (`worldRotY`) for vision-capable models—mirroring Project Ear-Cortex's ambient encoding + on-demand `focus_listen`.
+- **Seeing beyond text catalogs:** Lets AI employees directly observe interior colors, window light and weather outside, colleagues' actual outfits and expressions, and desk arrangements with their own eyes.
+- **Guardrails:** Strictly first-person FOV (never an omniscient top-down view, so walls and backs remain unseen), **ephemeral single-turn image injection** (not accumulated in chat history), low-resolution capture (`≤ 640×480`), and cooldown caps to keep cost predictable.
+
 ---
 
 ## 6. Resume roadmap & lab graduation criteria
