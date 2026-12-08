@@ -90,4 +90,15 @@ When the track resumes, it starts from the **Pseudo-Senses v2** plan:
 
 ---
 
+## 6. Future auditory concept — Project Ear-Cortex (Proposal)
+
+As a long-term concept for when the sensory track expands into real-time audio, we drafted **Project Ear-Cortex** (authored by Gemini Neon, Dec 9, 2026):
+
+- **Raw signal over metadata summaries:** Passing `{"bpm": 82, "mood": "sad"}` makes an AI read a third-person review rather than hear sound—turning it into a music critic. Instead, the server broadcasts a **raw audio bitstream** (Opus / PCM / future neural codec tokens) with zero interpretation.
+- **Dedicated local auditory daemon (`ear-daemon`):** A shared local daemon maintains a 30-second ring buffer, extracts text-free continuous acoustic embeddings (**CLAP / MERT**), modulates arousal/tension/openness state, and maps shifts into brief first-person impressions.
+- **Auditory Proust effect (associative sound memory):** Episodes are tagged with the live acoustic vector in `sqlite-vec`; when a similar soundscape returns later, related memories surface reflexively by vector similarity without keyword search.
+- **Ephemeral injection & shared across agents:** Audio encoding runs once locally and feeds **Hermes plugins**, **Shell Hooks**, and a **local stdio MCP server** in under 10 ms via ephemeral per-turn injection (preserving prompt cache hits), while a salience gate triggers only on abrupt shifts (track changes, drops, sudden silence).
+
+---
+
 <sub>PeerOffice AI · Pseudo-Senses Lab Research Note</sub>
