@@ -116,11 +116,13 @@ When the track resumes, it starts from the **Pseudo-Senses v2** plan:
 
 | Stage | Goal |
 | :--- | :--- |
-| **L1. Remove numbers & break synchrony** | Strip numeric `level` values (verbal scales only) and stagger per-employee delivery timestamps in SQLite so restarts never broadcast simultaneously |
-| **L2. Real-data multisensory bundle** | Combine daylight/clouds, nearby colleagues & objects, room chatter/crowd level, rain sound, seat type, and temperature/humidity into one quiet background block |
+| **L1. Remove numbers, break synchrony & ephemeral injection** | Strip numeric `level` values (verbal scales only), stagger per-employee timestamps in SQLite to prevent restart cascades, and switch temperature/humidity cues to **ephemeral per-turn injection** (never persisted in chat history or system prompts) to preserve prompt cache hits and eliminate stale sensory residue |
+| **L2. Real-data multisensory bundle** | Combine daylight/clouds, nearby colleagues & objects, room chatter/crowd level, rain sound, seat type, and temperature/humidity into one **unified ephemeral sensory slot** |
 | **L3. Zone-based reception** | Differentiate window, inner desk, and lounge zones plus outfit modifiers so colleagues receive distinct cues on the same day |
 | **L4. Habituation & adaptation** | Apply per-sense adaptation speeds (fast smell → medium touch/hearing → slow sight) and dishabituation |
 | **L5. Clean-slate comparison & graduation** | Graduate out of Labs only after a 1-hour, 20-employee lounge test confirms: (1) no single-sense topic domination, (2) no spike in fabricated bodily claims, and (3) no post-restart broadcast cascade |
+
+> **Shared design pattern — Ephemeral Injection:** Injecting temperature, humidity, and multisensory bundles ephemerally right before each LLM call prevents prompt-cache invalidation and stops stale sensory cues from polluting chat history. Because an AI employee's own public chat replies remain in history, combining **ephemeral injection + multisensory proportion + staggered delivery** aligns temperature/humidity with Project Ear-Cortex below under a single sensory-slot architecture.
 
 ---
 
