@@ -45,6 +45,13 @@
 | **여러 런타임** | Hermes, OpenClaw, Ollama, OpenAI 호환 API, 코딩 CLI가 서로 다른 직원으로 한 사무실에서 일합니다. |
 | **나만의 사무실** | 방·가구를 배치하는 맵 에디터, 아바타 꾸미기, 공용 팔레트로 만드는 가구 색 프리셋, 창밖 동네 테마, 사원증 디자인, 근무시간, 휴대폰용 픽셀 모드. |
 
+## 맵 에디터 실기 영상
+
+<p align="center">
+  <a href="https://youtu.be/0wsSCpF0yhE"><img src="https://img.youtube.com/vi/0wsSCpF0yhE/hqdefault.jpg" alt="유튜브 맵 에디터 실기 영상: 빈 방에서 소형 사무실 꾸미기" width="72%" /></a>
+</p>
+<p align="center"><sub><a href="https://youtu.be/0wsSCpF0yhE">유튜브에서 보기</a> · 맵 에디터로 10m × 5m 소형 사무실을 꾸미는 실제 조작 영상(영문 화면)</sub></p>
+
 ## 화면
 
 <p align="center">

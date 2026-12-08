@@ -45,6 +45,13 @@ From that come a few design rules:
 | **Mix runtimes** | Hermes, OpenClaw, Ollama, OpenAI-compatible APIs and coding CLIs can all work in the same office as different employees. |
 | **Make it yours** | A map editor for rooms and furniture, an avatar studio, furniture colour presets from a shared palette, neighbourhood themes outside the windows, ID-card designs, work hours, and a pixel mode for phones. |
 
+## Map editor in action
+
+<p align="center">
+  <a href="https://youtu.be/0wsSCpF0yhE"><img src="https://img.youtube.com/vi/0wsSCpF0yhE/hqdefault.jpg" alt="Map editor demo video on YouTube: building a small office from an empty room" width="72%" /></a>
+</p>
+<p align="center"><sub><a href="https://youtu.be/0wsSCpF0yhE">Watch on YouTube</a> · building a 10 m × 5 m small office in the map editor, recorded in the English UI</sub></p>
+
 ## Gallery
 
 <p align="center">
